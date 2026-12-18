@@ -1,0 +1,13 @@
+# Data acquisition/build environment. Python 3.10+ is recommended;
+# Python 3.12 is recommended for the cloud-based GFS dataset builder.
+numpy
+h5py
+xarray
+netCDF4
+tqdm
+cdsapi>=0.7.7
+dask
+zarr
+icechunk
+pcodec
+dynamical-catalog
